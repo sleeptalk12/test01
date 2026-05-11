@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+
+@layer base {
+  :root {
+    --color-primary: #1a1a1a;
+    --color-secondary: #f5f3ee;
+    --color-accent: #c8f04a;
+    --color-text: #222222;
+    --color-text-muted: #888888;
+    --color-border: #e0ddda;
+    --color-surface: #f8f7f4;
+    --color-inverse: #ffffff;
+    --font-primary: 'Pretendard', system-ui, sans-serif;
+    --font-display: 'Playfair Display', Georgia, serif;
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 32px;
+    --spacing-xl: 64px;
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 16px;
+    --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.08);
+    --shadow-elevated: 0 4px 20px rgba(0, 0, 0, 0.12);
+    --shadow-subtle: 0 1px 3px rgba(0, 0, 0, 0.06);
+    --transition-base: all 0.3s ease;
+    --transition-smooth: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-text);
+    background: var(--color-inverse);
+  }
+
+  #root {
+    min-height: 100svh;
+    width: 100%;
+    margin: 0;
+    text-align: initial;
+    border: none;
+    display: block;
+  }
+}
