@@ -1,4 +1,4 @@
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 import { Icon } from './Icon.jsx'
 
 const variants = {
@@ -27,7 +27,7 @@ export function Alert({ children, title, variant = 'info', className, onClose })
           type="button"
           onClick={onClose}
           className="shrink-0 self-start rounded p-0.5 opacity-60 hover:opacity-100"
-          aria-label="닫기"
+          aria-label="Close"
         >
           <Icon name="close" size={18} />
         </button>

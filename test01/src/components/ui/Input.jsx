@@ -1,4 +1,4 @@
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 
 export function Input({ className, type = 'text', ...props }) {
   return (

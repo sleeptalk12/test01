@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { createPortal } from 'react-dom'
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 import { Icon } from './Icon.jsx'
 
 export function Drawer({ open, onClose, title, children, side = 'right', className }) {
@@ -25,7 +25,7 @@ export function Drawer({ open, onClose, title, children, side = 'right', classNa
       <button
         type="button"
         className="absolute inset-0 bg-[rgba(18,18,18,0.35)]"
-        aria-label="닫기"
+        aria-label="Close overlay"
         onClick={onClose}
       />
       <aside
@@ -43,7 +43,7 @@ export function Drawer({ open, onClose, title, children, side = 'right', classNa
             type="button"
             onClick={onClose}
             className="ml-auto rounded-full p-1 text-[var(--color-text-muted)] hover:bg-[var(--color-secondary)]"
-            aria-label="닫기"
+            aria-label="Close"
           >
             <Icon name="close" />
           </button>

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 import { Icon } from './Icon.jsx'
 
 export function Accordion({ items, className, allowMultiple = false }) {

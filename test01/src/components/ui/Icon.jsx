@@ -1,4 +1,4 @@
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 
 const paths = {
   arrowRight: 'M5 12h14m-4 4l4-4-4-4',

@@ -1,4 +1,4 @@
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 
 export function Skeleton({ className, rounded = 'md' }) {
   const r = {

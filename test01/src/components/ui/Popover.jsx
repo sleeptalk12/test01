@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 
 export function Popover({ trigger, children, className }) {
   const [open, setOpen] = useState(false)

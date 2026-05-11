@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 
 export function Tabs({ tabs, defaultId, className }) {
   const [active, setActive] = useState(defaultId ?? tabs[0]?.id)

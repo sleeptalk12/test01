@@ -1,4 +1,4 @@
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 
 export function Switch({ className, checked, onChange, id, disabled, ...props }) {
   return (

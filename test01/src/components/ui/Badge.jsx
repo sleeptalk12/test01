@@ -1,4 +1,4 @@
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 
 const styles = {
   default: 'bg-[var(--color-secondary)] text-[var(--color-primary)] border border-[var(--color-border)]',

@@ -1,4 +1,4 @@
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 
 export function List({ children, className, ordered = false, ...props }) {
   const Tag = ordered ? 'ol' : 'ul'

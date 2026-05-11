@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import {
   Accordion,
   Alert,
@@ -48,7 +49,7 @@ import {
   Tooltip,
 } from '../components/ui/index.js'
 
-export function StyleGuide({ onBackHome }) {
+export default function GuidePage() {
   const [modalOpen, setModalOpen] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
   const [page, setPage] = useState(2)
@@ -59,13 +60,12 @@ export function StyleGuide({ onBackHome }) {
     <div className="min-h-svh bg-[var(--color-surface)] pb-24 pt-[72px]">
       <Navbar className="border-b border-[var(--color-border)] bg-white/95">
         <Container className="flex w-full max-w-none items-center px-0">
-          <button
-            type="button"
-            onClick={onBackHome}
+          <Link
+            to="/"
             className="[font-family:var(--font-display)] text-lg text-[var(--color-primary)] transition-opacity hover:opacity-70"
           >
-            ← Main
-          </button>
+            ← 홈
+          </Link>
           <NavBrand className="ml-6 max-sm:hidden">Style guide</NavBrand>
           <NavLinks className="max-md:hidden">
             <NavLink href="#forms">폼</NavLink>
@@ -320,8 +320,8 @@ export function StyleGuide({ onBackHome }) {
               </h2>
               <Breadcrumb
                 items={[
-                  { label: '홈', href: '#' },
-                  { label: '가이드', href: '#' },
+                  { label: '홈', href: '/' },
+                  { label: '가이드', href: '/guide' },
                   { label: '컴포넌트' },
                 ]}
                 className="mb-10"

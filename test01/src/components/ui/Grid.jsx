@@ -1,4 +1,4 @@
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 
 export function Grid({ children, className, cols = 3, gap = 'lg' }) {
   const gaps = { sm: 'gap-4', md: 'gap-6', lg: 'gap-8' }

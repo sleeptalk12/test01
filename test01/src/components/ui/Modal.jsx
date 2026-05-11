@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { createPortal } from 'react-dom'
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 import { Icon } from './Icon.jsx'
 
 export function Modal({ open, onClose, title, children, className }) {
@@ -20,7 +20,7 @@ export function Modal({ open, onClose, title, children, className }) {
       <button
         type="button"
         className="absolute inset-0 bg-[rgba(18,18,18,0.45)] backdrop-blur-[2px] transition-opacity"
-        aria-label="닫기"
+        aria-label="Close overlay"
         onClick={onClose}
       />
       <div
@@ -41,7 +41,7 @@ export function Modal({ open, onClose, title, children, className }) {
             type="button"
             onClick={onClose}
             className="ml-auto rounded-full p-1 text-[var(--color-text-muted)] transition-colors hover:bg-[var(--color-secondary)] hover:text-[var(--color-primary)]"
-            aria-label="닫기"
+            aria-label="Close"
           >
             <Icon name="close" />
           </button>

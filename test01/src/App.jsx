@@ -1,13 +1,10 @@
-import { useState } from 'react'
-import { MainDesign } from './pages/MainDesign.jsx'
-import { StyleGuide } from './pages/StyleGuide.jsx'
+import { BrowserRouter } from 'react-router-dom'
+import AppRouter from './routes/AppRouter.jsx'
 
 export default function App() {
-  const [view, setView] = useState('home')
-
-  return view === 'guide' ? (
-    <StyleGuide onBackHome={() => setView('home')} />
-  ) : (
-    <MainDesign onOpenGuide={() => setView('guide')} />
+  return (
+    <BrowserRouter>
+      <AppRouter />
+    </BrowserRouter>
   )
 }

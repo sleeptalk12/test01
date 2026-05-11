@@ -1,4 +1,4 @@
-import { cn } from '../../lib/cn.js'
+import { cn } from '../../utils/cn.js'
 
 export function Stack({ children, className, gap = 'md', horizontal = false }) {
   const gaps = { sm: 'gap-2', md: 'gap-4', lg: 'gap-8' }
